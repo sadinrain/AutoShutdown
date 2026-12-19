@@ -1,5 +1,6 @@
 ﻿$ErrorActionPreference='Stop'
 Set-Location $PSScriptRoot
+New-Item -ItemType Directory -Path release -Force | Out-Null
 $bin=(Get-ChildItem -Directory llvm-mingw* | Select-Object -First 1).FullName
 if($bin){$env:Path="$bin\bin;$env:Path"}
 i686-w64-mingw32-windres src/app.rc -o app.o

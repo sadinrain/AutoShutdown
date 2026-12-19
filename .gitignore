@@ -2,3 +2,5 @@ llvm-mingw*/
 tools.zip
 *.o
 *.ini
+/release/
+*.exe
